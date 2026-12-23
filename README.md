@@ -1,6 +1,6 @@
 # Amr Abdeltawab
 
-**Backend developer in Giza, Egypt.** I build APIs and web platforms with Go, PHP (Laravel, Magento), and Python (Django, FastAPI).
+**Software developer in Cairo, Egypt.** I build APIs and web platforms with Go, PHP (Laravel, Magento), and Python (Django, FastAPI).
 
 I work full time at **Homzmart** and part time at **Medicaspace**, and I build open-source tools you can host yourself.
 
