@@ -18,18 +18,18 @@ Run a company of AI employees on your own machine. You approve the plan, they wr
 <sub>Go · Python · Next.js · PostgreSQL</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/amr-abdeltawab-ahmed/rendezly"><img src="https://raw.githubusercontent.com/amr-abdeltawab-ahmed/rendezly/HEAD/.github/images/booking.png" alt="Rendezly: a booking page where a guest picks a day and a time"></a>
-<h3><a href="https://github.com/amr-abdeltawab-ahmed/rendezly">Rendezly</a></h3>
-Appointment scheduling, an alternative to Calendly. PostgreSQL rules out double bookings, and it works with Google Calendar and Meet.
+<a href="https://github.com/amr-abdeltawab-ahmed/remedessa"><img src="https://raw.githubusercontent.com/amr-abdeltawab-ahmed/remedessa/HEAD/.github/images/shop.png" alt="Remedessa: the shop, with products, prices, and a prescription label"></a>
+<h3><a href="https://github.com/amr-abdeltawab-ahmed/remedessa">Remedessa</a></h3>
+An online pharmacy with cash on delivery. A pharmacist reviews each prescription, and the stock that expires first is sold first.
 <br><br>
-<sub>Go · PostgreSQL · Redis · React</sub>
+<sub>Laravel · MySQL · React · TypeScript</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/amr-abdeltawab-ahmed/knotera"><img src="https://raw.githubusercontent.com/amr-abdeltawab-ahmed/knotera/HEAD/.github/images/editor.png" alt="Knotera: the visual workflow editor"></a>
-<h3><a href="https://github.com/amr-abdeltawab-ahmed/knotera">Knotera</a></h3>
-Workflow automation on a visual canvas, a small alternative to Zapier and n8n. Executions continue where they stopped after a restart.
+<a href="https://github.com/amr-abdeltawab-ahmed/crewvana"><img src="https://raw.githubusercontent.com/amr-abdeltawab-ahmed/crewvana/HEAD/.github/images/home.png" alt="Crewvana: the home page, with leave requests that wait for approval"></a>
+<h3><a href="https://github.com/amr-abdeltawab-ahmed/crewvana">Crewvana</a></h3>
+HR for small companies: people, leave, and payroll, with payslips in English and Arabic. Finalized months are locked in the database.
 <br><br>
-<sub>Go · PostgreSQL · Redis · React</sub>
+<sub>Rust · PostgreSQL · React · TypeScript</sub>
 </td>
 </tr>
 </table>
@@ -37,11 +37,11 @@ Workflow automation on a visual canvas, a small alternative to Zapier and n8n. E
 ## More projects
 
 - **Weather Atlas (ECIP)**, my graduation project: a GIS climate platform for Egypt's Ministry of Environment, under UNDP and GCF. It covers climate data and projections from 1900 to 2100 for all 27 governorates, with interactive maps, regional comparisons, and a chatbot. <br><sub>FastAPI · React · PostGIS · TimescaleDB · GeoPandas · xarray</sub>
-- **[Crewvana](https://github.com/amr-abdeltawab-ahmed/crewvana)**: HR for small companies, with leave, payroll, and payslips in English and Arabic. <br><sub>Rust · PostgreSQL · React · TypeScript</sub>
+- **[Rendezly](https://github.com/amr-abdeltawab-ahmed/rendezly)**: appointment scheduling, an alternative to Calendly, with Google Calendar and Meet. PostgreSQL rules out double bookings. <br><sub>Go · PostgreSQL · Redis · React</sub>
+- **[Knotera](https://github.com/amr-abdeltawab-ahmed/knotera)**: workflow automation on a visual canvas, a small alternative to Zapier and n8n. Executions continue after a restart. <br><sub>Go · PostgreSQL · Redis · React</sub>
 - **[Seatvana](https://github.com/amr-abdeltawab-ahmed/seatvana)**: venue exploration and seat booking: see the view from your seat in 360°, then book it. <br><sub>Go · Next.js · PostgreSQL</sub>
 - **[Lendestra](https://github.com/amr-abdeltawab-ahmed/lendestra)**: peer-to-peer lending with a double-entry ledger, auto-invest, and simulated payments. <br><sub>Django REST Framework · PostgreSQL · React · TypeScript</sub>
 - **[Enrolera](https://github.com/amr-abdeltawab-ahmed/enrolera)**: student affairs for one college, with enrolment, grades, transcripts, and requests. <br><sub>Django REST Framework · PostgreSQL · React · TypeScript</sub>
-- **[Remedessa](https://github.com/amr-abdeltawab-ahmed/remedessa)**: an online pharmacy with prescription review, expiry-aware stock, and cash on delivery. <br><sub>Laravel · MySQL · React · TypeScript</sub>
 - **[Ordivana](https://github.com/amr-abdeltawab-ahmed/ordivana)**: shop orders with stock reservation, refunds, and safe, simulated payments. <br><sub>Laravel · MySQL · React · TypeScript</sub>
 - **[Climundo](https://github.com/amr-abdeltawab-ahmed/climundo)**: a climate data explorer for Egypt, with observations and CMIP6 scenarios by governorate. <br><sub>FastAPI · PostGIS · React · TypeScript</sub>
 
