@@ -1,6 +1,6 @@
 # Amr Abdeltawab
 
-**Software developer in Cairo, Egypt.** I build APIs and web platforms with Go, PHP (Laravel, Magento), and Python (Django, FastAPI).
+**Software developer in Cairo, Egypt.** I build APIs and web platforms with PHP (Laravel, Magento), Go, Rust, and Python (Django, FastAPI).
 
 I work full time at **Homzmart** and part time at **Medicaspace**, and I build open-source tools you can host yourself.
 
@@ -37,10 +37,13 @@ Workflow automation on a visual canvas, a small alternative to Zapier and n8n. E
 ## More projects
 
 - **Weather Atlas (ECIP)**, my graduation project: a GIS climate platform for Egypt's Ministry of Environment, under UNDP and GCF. It covers climate data and projections from 1900 to 2100 for all 27 governorates, with interactive maps, regional comparisons, and a chatbot. <br><sub>FastAPI · React · PostGIS · TimescaleDB · GeoPandas · xarray</sub>
-- **[P2P Lending Platform](https://github.com/amr-abdeltawab-ahmed/p2p-lending-platform)**: an API for loans, offers, wallets, and repayments, with atomic transactions and an audit trail. <br><sub>Django REST Framework · PostgreSQL · Redis · Docker</sub>
-- **[Smart Order System](https://github.com/amr-abdeltawab-ahmed/smart-order-system)**: an order and payment API with JWT authentication and payment gateways you can extend. <br><sub>Laravel · MySQL · Swagger · Docker</sub>
-- **[PharmaGo](https://github.com/amr-abdeltawab-ahmed/medical-ecommerce)**: a medical store with guest checkout, an admin dashboard, and audit logs. <br><sub>Laravel · Blade · Tailwind CSS · MySQL</sub>
-- **[Student Affairs Website](https://github.com/amr-abdeltawab-ahmed/Student-Affairs-Website)**: student records, enrollments, and departments, with live search. <br><sub>Django · PostgreSQL · jQuery</sub>
+- **[Crewvana](https://github.com/amr-abdeltawab-ahmed/crewvana)**: HR for small companies, with leave, payroll, and payslips in English and Arabic. <br><sub>Rust · PostgreSQL · React · TypeScript</sub>
+- **[Seatvana](https://github.com/amr-abdeltawab-ahmed/seatvana)**: venue exploration and seat booking: see the view from your seat in 360°, then book it. <br><sub>Go · Next.js · PostgreSQL</sub>
+- **[Lendestra](https://github.com/amr-abdeltawab-ahmed/lendestra)**: peer-to-peer lending with a double-entry ledger, auto-invest, and simulated payments. <br><sub>Django REST Framework · PostgreSQL · React · TypeScript</sub>
+- **[Enrolera](https://github.com/amr-abdeltawab-ahmed/enrolera)**: student affairs for one college, with enrolment, grades, transcripts, and requests. <br><sub>Django REST Framework · PostgreSQL · React · TypeScript</sub>
+- **[Remedessa](https://github.com/amr-abdeltawab-ahmed/remedessa)**: an online pharmacy with prescription review, expiry-aware stock, and cash on delivery. <br><sub>Laravel · MySQL · React · TypeScript</sub>
+- **[Ordivana](https://github.com/amr-abdeltawab-ahmed/ordivana)**: shop orders with stock reservation, refunds, and safe, simulated payments. <br><sub>Laravel · MySQL · React · TypeScript</sub>
+- **[Climundo](https://github.com/amr-abdeltawab-ahmed/climundo)**: a climate data explorer for Egypt, with observations and CMIP6 scenarios by governorate. <br><sub>FastAPI · PostGIS · React · TypeScript</sub>
 
 ## Experience
 
@@ -57,8 +60,8 @@ Honorable Mention, ICPC ECPC Qualifications 2023.
 
 | | |
 |---|---|
-| **Languages** | Go, PHP, Python, JavaScript, SQL, Java, C/C++ |
-| **Backend** | Laravel, Magento, Django, FastAPI, RESTful APIs |
+| **Languages** | PHP, Go, Rust, Python, TypeScript, JavaScript, SQL, Java, C/C++ |
+| **Backend** | Laravel, Magento, Django, Django REST Framework, FastAPI, RESTful APIs, OpenAPI |
 | **Databases** | PostgreSQL (PostGIS, TimescaleDB), MySQL, SQL Server, MongoDB |
-| **Cloud and tools** | AWS, Docker, Git, Selenium |
-| **Frontend** | React, Blade, Tailwind CSS, Bootstrap, jQuery |
+| **Cloud and tools** | AWS, Docker, GitHub Actions, Git, Selenium, Playwright |
+| **Frontend** | React, TanStack Query, Vite, Blade, Tailwind CSS, Bootstrap, jQuery |
