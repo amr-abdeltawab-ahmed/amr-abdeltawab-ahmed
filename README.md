@@ -4,7 +4,7 @@
 
 I work full time at **Homzmart** and part time at **Medicaspace**, and I build open-source tools you can host yourself.
 
-[LinkedIn](https://www.linkedin.com/in/amr-abdeltawabb/) · [amr.abdeltawabb@gmail.com](mailto:amr.abdeltawabb@gmail.com)
+[Portfolio](https://www.amrabdeltawab.com) · [3D office](https://office.amrabdeltawab.com) · [LinkedIn](https://www.linkedin.com/in/amr-abdeltawabb/) · [amr.abdeltawabb@gmail.com](mailto:amr.abdeltawabb@gmail.com)
 
 ## Open source
 
